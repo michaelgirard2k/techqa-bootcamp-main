@@ -19,7 +19,6 @@ jobs:
 
       - name: Restore dependencies
         run: dotnet restore PixelVault.slnx
-        run: npm ci
 
       - name: Build
         run: dotnet build PixelVault.slnx --no-restore --configuration Release
@@ -29,6 +28,10 @@ jobs:
 
       - name: Run unit tests (answers)
         run: dotnet test tests/PixelVault.IntegrationTests --filter "FullyQualifiedName~PixelVault.IntegrationTests.Answers." --no-build --configuration Release
+
+      - name: Install dependencies
+        working-directory: tests/PixelVault.E2ETests
+        run: npm ci 
 
       - name: Run end-to-end tests (answers)
         working-directory: tests/PixelVault.E2ETests
