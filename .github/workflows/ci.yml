@@ -19,6 +19,7 @@ jobs:
 
       - name: Restore dependencies
         run: dotnet restore PixelVault.slnx
+        run: npm ci
 
       - name: Build
         run: dotnet build PixelVault.slnx --no-restore --configuration Release
