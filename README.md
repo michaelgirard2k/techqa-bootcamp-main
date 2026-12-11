@@ -6,7 +6,7 @@ service layers contain business rules written to be unit tested, mocked and muta
 
 No real money, cards or orders are involved.
 
-## Getting started
+## Getting started A new
 
 - [ ] **Install the [.NET 10 SDK](https://dotnet.microsoft.com/download)** (10.0.100 or newer). Check with `dotnet --version`.
 - [ ] **Install [Node.js 22 LTS](https://nodejs.org/)** (22.13 or newer). Check with `node --version`.
