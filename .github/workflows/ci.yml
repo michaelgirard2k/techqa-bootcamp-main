@@ -26,5 +26,5 @@ jobs:
       - name: Run unit tests (answers)
         run: dotnet test tests/PixelVault.UnitTests --filter "FullyQualifiedName~PixelVault.UnitTests.Answers." --no-build --configuration Release
 
-        - name: Run unit tests (answers)
+      - name: Run unit tests (answers)
         run: dotnet test tests/PixelVault.IntegrationTests --filter "FullyQualifiedName~PixelVault.IntegrationTests.Answers." --no-build --configuration Release
